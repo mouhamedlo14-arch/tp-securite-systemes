@@ -46,3 +46,12 @@ Inventaire technique et posture de sécurité, en distinguant **faits observés*
 - **Réseau :** Hôte uniquement (VMnet1), **isolé d'Internet**
 
 > ⚠️ Toutes les manipulations sont réalisées sur des machines virtuelles, sur un réseau isolé, à des fins strictement pédagogiques.
+> ## 🔴 TP 1.3 — Durcissement des systèmes
+
+Mise en œuvre d'un socle de durcissement sur **Windows 11 Pro** et **Ubuntu Server**, avec comparaison avant / après.
+
+- **Ubuntu** : pare-feu UFW restrictif (SSH limité au réseau d'administration), authentification SSH par clé Ed25519 avec désactivation du mot de passe, mises à jour de sécurité, réduction des services (apache2 désactivé).
+- **Windows** : réactivation du pare-feu (3 profils), vérification de Microsoft Defender, inventaire des comptes administrateurs et des ports.
+- **Vérification** : tableau avant/après, preuves (`sshd -T`, refus du mot de passe, scan nmap).
+
+📄 Rapport : `Rapport_TP1.3_Durcissement_Systemes.pdf`
